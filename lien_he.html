@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="vi" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UniSpace — Liên hệ | Contact</title>
+  <meta name="description" content="UniSpace — Thông tin liên hệ, CV cá nhân và biểu mẫu góp ý hỗ trợ trực tiếp qua EmailJS.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23171717'/%3E%3Cpath d='M25 13L16 8.5 7 13l9 4.5L25 13z' fill='none' stroke='%23ffffff' stroke-width='2' stroke-linejoin='round'/%3E%3Cpath d='M10.5 15v5c0 1.4 2.5 2.5 5.5 2.5s5.5-1.1 5.5-2.5v-5' fill='none' stroke='%23ffffff' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E">
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem("unispace_theme");
+        if (t && ["light","dark","latte","monet"].indexOf(t) !== -1) document.documentElement.setAttribute("data-theme", t);
+        var fs = localStorage.getItem("unispace_font_scale");
+        if (fs && ["90","100","112","125"].indexOf(fs) !== -1) document.documentElement.setAttribute("data-font-scale", fs);
+        var ct = localStorage.getItem("unispace_contrast");
+        if (ct === "high") document.documentElement.setAttribute("data-contrast", "high");
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="css/themes.css">
+  <link rel="stylesheet" href="css/lien_he.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/mono.css">
+</head>
+<body>
+
+  <!-- Thanh điều hướng -->
+  <header class="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">
+        <span class="logo-badge">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10L12 5 2 10l10 5 10-5z"/><path d="M6 12v5c0 1.7 2.7 3 6 3s6-1.3 6-3v-5"/></svg>
+        </span>
+        <span class="logo-text">Uni<em>Space</em></span>
+      </a>
+      <nav class="nav-links">
+        <a href="index.html" class="nav-link">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+          Home
+        </a>
+        <a href="expense.html" class="nav-link">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12V7H5a2 2 0 0 1 0-4h14v4"/><path d="M3 5v14a2 2 0 0 0 2 2h16v-5"/><path d="M18 12a2 2 0 0 0 0 4h4v-4z"/></svg>
+          Smart Expense
+        </a>
+        <a href="schedule.html" class="nav-link">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+          Smart Schedule
+        </a>
+        <a href="lien_he.html" class="nav-link active">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          Liên hệ
+        </a>
+      </nav>
+      <div class="nav-actions">
+        <button class="icon-btn" id="themeBtn" title="Đổi theme">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="13.5" cy="6.5" r=".5"/><circle cx="17.5" cy="10.5" r=".5"/><circle cx="8.5" cy="7.5" r=".5"/><circle cx="6.5" cy="12.5" r=".5"/><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.926 0 1.648-.746 1.648-1.688 0-.437-.18-.835-.437-1.125-.29-.289-.438-.652-.438-1.125a1.64 1.64 0 0 1 1.668-1.668h1.996c3.051 0 5.555-2.503 5.555-5.554C21.965 6.012 17.461 2 12 2z"/></svg>
+        </button>
+        <button class="icon-btn" id="chatBtn" title="Mở UniBot">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+        </button>
+        <button class="icon-btn language-toggle" type="button" data-lang-toggle title="Switch to English" aria-label="Switch to English">EN</button>
+        <div class="avatar-wrap">
+          <button class="avatar" id="avatarBtn" title="Tài khoản demo">K</button>
+          <div class="avatar-menu" id="avatarMenu">
+            <div class="avatar-menu-head"><strong id="accountName" data-i18n-ignore>Khách</strong><span id="accountStatus" data-i18n>Đăng nhập demo</span></div>
+            <button data-action="login">✎ <span data-i18n>Đổi tên / đăng nhập</span></button>
+            <button data-action="theme">Theme Gallery</button>
+            <button data-action="reset">↺ <span data-i18n>Reset Demo Data</span></button>
+            <button class="danger-action" data-action="clear-all"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="3 6 5 6 21 6"/><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></svg> <span data-i18n>Xóa toàn bộ dữ liệu</span></button>
+          </div>
+        </div>
+        <button class="icon-btn hamburger" id="hamburgerBtn" title="Menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+    <nav class="mobile-menu" id="mobileMenu">
+      <a href="index.html" class="nav-link">Home</a>
+      <a href="expense.html" class="nav-link">Smart Expense</a>
+      <a href="schedule.html" class="nav-link">Smart Schedule</a>
+      <a href="lien_he.html" class="nav-link active">Liên hệ</a>
+      <details class="mobile-quick-menu">
+        <summary>Thêm nhanh</summary>
+        <div class="mobile-quick-grid">
+          <button type="button" data-qa="transaction">Thêm giao dịch</button>
+          <button type="button" data-qa="schedule">Thêm lịch</button>
+          <button type="button" data-qa="task">Thêm công việc</button>
+          <button type="button" data-qa="note">Thêm ghi chú</button>
+          <button type="button" data-qa="group">Chi tiêu nhóm</button>
+        </div>
+      </details>
+    </nav>
+  </header>
+
+  <!-- Liên hệ cá nhân -->
+  <main class="container page contact-page">
+    <!-- CV: sửa nội dung trong [ngoặc vuông] -->
+    <article class="card cv">
+      <aside class="cv-sidebar">
+        <div class="cv-avatar-wrap">
+          <img src="assets/avatar.webp" alt="Ảnh Lương Thị Mai Linh">
+        </div>
+        <section class="cv-block">
+          <h2>Liên hệ</h2>
+          <div class="cv-contact-list">
+            <a class="cv-contact-bullet" href="tel:0378119474">
+              <span class="cv-ci" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span>
+              <span>0378 119 474</span>
+            </a>
+            <a class="cv-contact-bullet" href="mailto:25816006@student.hcmute.edu.vn">
+              <span class="cv-ci" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></span>
+              <span>25816006@student.hcmute.edu.vn</span>
+            </a>
+            <a class="cv-contact-bullet" href="https://www.facebook.com/watashimid" target="_blank" rel="noopener noreferrer">
+              <span class="cv-ci" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></span>
+              <span>facebook.com/watashimid</span>
+            </a>
+            <span class="cv-contact-bullet cv-contact-static">
+              <span class="cv-ci" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></span>
+              <span>Thành phố Đồng Nai</span>
+            </span>
+          </div>
+        </section>
+        <section class="cv-block">
+          <h2>Kỹ năng</h2>
+          <ul class="cv-list">
+            <li>HTML, CSS, JavaScript</li>
+            <!-- <li>[Kỹ năng khác]</li> -->
+          </ul>
+        </section>
+        <section class="cv-block">
+          <h2>Ngoại ngữ</h2>
+          <div class="cv-lang-list">
+            <p class="cv-lang-item"><span>Tiếng trung</span><strong>HSK1</strong></p>
+            <p class="cv-lang-item"><span>Tiếng anh</span><strong>B1</strong></p>
+          </div>
+        </section>
+      </aside>
+      <div class="cv-body">
+        <header class="cv-header">
+          <h1 data-i18n-ignore>Lương Thị Mai Linh</h1>
+          <p class="cv-title">QA-QC</p>
+        </header>
+        <section class="cv-section">
+          <h2>Mục tiêu nghề nghiệp</h2>
+          <p>Trau dồi thêm kinh nghiệm để ứng dụng được kiến thức cả hai ngành học</p>
+        </section>
+        <!-- Mở lại mục Kinh nghiệm khi có nội dung:
+        <section class="cv-section">
+          <h2>Kinh nghiệm</h2>
+          <h3>[Chức danh] – [Công ty]</h3>
+          <p class="cv-time">[Tháng/năm – Tháng/năm]</p>
+          <ul class="cv-list"><li>[Việc đã làm và kết quả cụ thể]</li></ul>
+        </section>
+        -->
+        <section class="cv-section">
+          <h2>Dự án</h2>
+          <div class="cv-entry">
+            <h3>UniSpace</h3>
+            <ul class="cv-list"><li>Website quản lý chi tiêu và lịch trình, viết bằng HTML5, CSS, JavaScript Vanilla.</li></ul>
+          </div>
+        </section>
+        <section class="cv-section">
+          <h2>Học vấn</h2>
+          <div class="cv-edu-list">
+            <div class="cv-entry">
+              <h3>Trường cao đẳng kĩ thuật công nghệ đồng nai - năm 2 ngành công nghệ thông tin</h3>
+            </div>
+            <div class="cv-entry">
+              <h3>Trường đại học công nghệ kĩ thuật (HCMUTE) - năm 2 ngành công nghệ hóa thực phẩm</h3>
+              <!-- <p class="cv-time">[Năm – Năm]</p> -->
+            </div>
+          </div>
+        </section>
+      </div>
+    </article>
+
+    <div class="cv-actions" aria-label="Thao tác liên hệ nhanh">
+      <a class="btn btn-ghost" href="tel:0378119474">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        <span data-i18n>Gọi điện</span>
+      </a>
+      <a class="btn btn-ghost" href="#feedbackSection" data-scroll-feedback>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+        <span data-i18n>Gửi email</span>
+      </a>
+      <button class="btn btn-ghost" type="button" data-copy-phone>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+        <span data-i18n>Sao chép số điện thoại</span>
+      </button>
+      <button class="btn btn-primary" type="button" id="printCv">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
+        <span data-i18n>In / Lưu PDF</span>
+      </button>
+    </div>
+
+    <section class="card feedback" id="feedbackSection">
+      <div class="feedback-head">
+        <h2>Góp ý và hỗ trợ</h2>
+        <p class="feedback-sub" data-i18n>Gửi câu hỏi, góp ý hoặc báo lỗi — mình sẽ phản hồi sớm nhất qua email của bạn.</p>
+      </div>
+      <form id="feedbackForm">
+        <div class="feedback-row">
+          <label>Họ tên<input class="input" name="from_name" autocomplete="name" placeholder="Nhập họ và tên" required></label>
+          <label>Email của bạn<input class="input" type="email" name="reply_to" autocomplete="email" placeholder="example@email.com" required></label>
+        </div>
+        <label>Chủ đề<select class="select" name="subject"><option>Góp ý</option><option>Cần hỗ trợ</option><option>Báo lỗi</option></select></label>
+        <label>Nội dung<textarea class="textarea" name="message" rows="5" maxlength="2000" placeholder="Viết nội dung bạn muốn trao đổi..." required></textarea></label>
+        <div class="feedback-status" id="feedbackStatus" role="status" aria-live="polite" hidden></div>
+        <div class="feedback-submit-row">
+          <button class="btn btn-primary" type="submit">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+            <span data-i18n>Gửi góp ý</span>
+          </button>
+        </div>
+      </form>
+    </section>
+
+    <section class="card references-card" aria-labelledby="referencesHeading">
+      <div class="references-head">
+        <span class="references-eyebrow" data-i18n>NGUỒN THAM KHẢO</span>
+        <h2 id="referencesHeading" data-i18n>Nguồn cảm hứng &amp; tham khảo</h2>
+        <p class="references-sub" data-i18n>UniSpace tham khảo trải nghiệm quản lý chi tiêu và lịch trình từ các ứng dụng sau.</p>
+      </div>
+      <div class="ref-grid">
+        <a class="ref-item" href="https://play.google.com/store/apps/details?id=com.zotiger.accountbook" target="_blank" rel="noopener noreferrer">
+          <span class="ref-logo-wrap">
+            <img src="assets/ref-money-plus.png" alt="Logo Money+ Cute Expense Tracker" loading="lazy">
+          </span>
+          <span class="ref-copy">
+            <strong class="ref-name" data-i18n-ignore>Money+ Cute Expense Tracker</strong>
+            <span class="ref-desc" data-i18n>Tham khảo ý tưởng quản lý thu chi (Smart Expense)</span>
+            <span class="ref-domain" data-i18n-ignore>play.google.com</span>
+          </span>
+          <span class="ref-ext" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></span>
+        </a>
+        <a class="ref-item" href="https://calendar.google.com" target="_blank" rel="noopener noreferrer">
+          <span class="ref-logo-wrap">
+            <img src="assets/ref-google-calendar.png" alt="Logo Google Calendar" loading="lazy">
+          </span>
+          <span class="ref-copy">
+            <strong class="ref-name" data-i18n-ignore>Google Calendar</strong>
+            <span class="ref-desc" data-i18n>Tham khảo ý tưởng lịch trình &amp; kế hoạch (Smart Schedule)</span>
+            <span class="ref-domain" data-i18n-ignore>calendar.google.com</span>
+          </span>
+          <span class="ref-ext" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+
+  <!-- Thanh điều hướng đáy cho điện thoại / máy tính bảng -->
+  <nav class="bottom-nav" aria-label="Điều hướng chính">
+    <a href="index.html" class="bottom-nav-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg><span>Trang chủ</span></a>
+    <a href="expense.html" class="bottom-nav-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12V7H5a2 2 0 0 1 0-4h14v4"/><path d="M3 5v14a2 2 0 0 0 2 2h16v-5"/><path d="M18 12a2 2 0 0 0 0 4h4v-4z"/></svg><span>Chi tiêu</span></a>
+    <a href="schedule.html" class="bottom-nav-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg><span>Lịch trình</span></a>
+    <a href="lien_he.html" class="bottom-nav-item active" aria-current="page"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg><span>Liên hệ</span></a>
+  </nav>
+
+  <script src="js/storage.js"></script>
+  <script src="js/role.js"></script>
+  <script src="js/theme.js"></script>
+  <script src="js/chatbot.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+  <script src="js/email-config.js"></script>
+  <script src="js/contact.js"></script>
+  <script src="js/i18n.js"></script>
+</body>
+</html>

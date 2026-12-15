@@ -1,0 +1,126 @@
+/* Hàng thống kê tổng quan */
+.stat-row { margin-bottom: 20px; }
+
+/* Thanh lọc giao dịch */
+.filter-bar { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 14px; }
+.filter-select { width: auto; min-width: 156px; }
+.tx-summary {
+  display: flex; gap: 18px; flex-wrap: wrap;
+  padding: 12px 16px; background: var(--bg);
+  border: 1px solid var(--border); border-radius: var(--radius-sm);
+  font-size: .9rem; margin-bottom: 10px;
+}
+.tx-summary b { font-size: .96rem; }
+.tx-tags { display: flex; gap: 5px; margin-top: 4px; flex-wrap: wrap; }
+.tx-tags .badge { font-size: .75rem; padding: 3px 9px; }
+
+/* Ngân sách */
+.budget-overview { display: flex; gap: 14px; flex-wrap: wrap; margin-bottom: 16px; }
+.budget-overview .bo-item {
+  flex: 1; min-width: 160px; background: var(--bg);
+  border: 1px solid var(--border); border-radius: var(--radius-sm);
+  padding: 14px 16px;
+}
+.budget-overview .bo-item b { font-size: 1.15rem; display: block; margin-top: 4px; }
+.budget-item {
+  display: flex; align-items: center; gap: 14px;
+  padding: 15px 6px; border-bottom: 1px solid var(--border);
+}
+.budget-item:last-child { border-bottom: none; }
+.budget-info { flex: 1; min-width: 0; }
+.budget-name { font-weight: 700; font-size: .95rem; display: flex; align-items: center; gap: 8px; }
+.budget-bar { margin-top: 8px; }
+.budget-nums { font-size: .84rem; color: var(--text-soft); margin-top: 6px; }
+.budget-warn { font-size: .84rem; font-weight: 700; color: var(--warning); margin-top: 4px; }
+.budget-warn.over { color: var(--danger); }
+
+/* Danh mục */
+.cat-type-toggle { display: flex; gap: 8px; margin-bottom: 16px; }
+.cat-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 13px; }
+.cat-card {
+  display: flex; align-items: center; gap: 12px;
+  background: var(--bg); border: 1px solid var(--border);
+  border-radius: var(--radius-md); padding: 14px 16px;
+  transition: border-color .18s ease, box-shadow .18s ease;
+}
+.cat-card:hover { border-color: var(--primary); box-shadow: var(--shadow-sm); }
+.cat-card .tx-icon { width: 42px; height: 42px; }
+.cat-card .cat-name { font-weight: 700; font-size: .94rem; flex: 1; min-width: 0; overflow-wrap: anywhere; }
+.cat-card .cat-count { font-size: .8rem; color: var(--text-soft); }
+
+/* Group Expense */
+.group-card {
+  display: flex; align-items: center; gap: 14px;
+  background: var(--bg); border: 1.5px solid var(--border);
+  border-radius: var(--radius-md); padding: 16px 18px;
+  margin-bottom: 12px; cursor: pointer;
+  transition: border-color .18s ease, box-shadow .18s ease, background .18s ease;
+}
+.group-card:hover { border-color: var(--primary); box-shadow: var(--shadow-sm); }
+.group-card.active { border-color: var(--primary); background: var(--primary-soft); }
+.group-avatars { display: flex; }
+.group-avatars .avatar { width: 36px; height: 36px; font-size: .78rem; margin-left: -8px; border-width: 2px; }
+.group-avatars .avatar:first-child { margin-left: 0; }
+.group-info { flex: 1; min-width: 0; }
+.group-info .g-name { font-weight: 800; font-size: 1rem; }
+.group-info .g-meta { font-size: .84rem; color: var(--text-soft); margin-top: 2px; }
+.member-row {
+  display: flex; align-items: center; gap: 11px;
+  padding: 10px 4px; border-bottom: 1px solid var(--border);
+}
+.member-row:last-child { border-bottom: none; }
+.member-row .avatar { width: 36px; height: 36px; font-size: .78rem; }
+.member-row .m-name { flex: 1; font-weight: 600; font-size: .92rem; }
+.settle-row {
+  display: flex; align-items: center; gap: 10px;
+  padding: 11px 13px; border-radius: var(--radius-sm);
+  background: var(--bg); border: 1px solid var(--border);
+  margin-bottom: 8px; font-size: .88rem;
+}
+.settle-row .arrow { color: var(--primary); font-weight: 800; }
+.settle-row b { white-space: nowrap; }
+.suggest-box {
+  background: var(--success-soft); border: 1px solid var(--success);
+  border-radius: var(--radius-sm); padding: 12px 14px;
+  font-size: .9rem; margin-bottom: 8px; color: var(--text);
+}
+.add-member-form { display: flex; gap: 8px; margin-top: 12px; }
+.add-member-form .input { flex: 1; }
+.ge-item {
+  display: flex; align-items: center; gap: 13px;
+  padding: 13px 6px; border-bottom: 1px solid var(--border);
+}
+.ge-item:last-child { border-bottom: none; }
+.ge-info { flex: 1; min-width: 0; }
+.ge-title { font-weight: 700; font-size: .94rem; overflow-wrap: anywhere; }
+.ge-meta { font-size: .82rem; color: var(--text-soft); margin-top: 2px; }
+.ge-shares { font-size: .8rem; color: var(--text-soft); margin-top: 4px; }
+
+/* Báo cáo */
+.chart-lg { height: 290px; }
+.cat-rank-row { display: flex; align-items: center; gap: 10px; padding: 8px 0; font-size: .9rem; }
+.cat-rank-row .rank-dot { width: 12px; height: 12px; border-radius: 4px; flex-shrink: 0; }
+.cat-rank-row .rank-name { flex: 1; font-weight: 600; }
+.cat-rank-row .rank-val { font-weight: 800; }
+.cat-rank-row .rank-pct { color: var(--text-soft); font-size: .82rem; width: 48px; text-align: right; }
+
+/* Bảng xem trước import */
+.import-table-wrap { overflow-x: auto; max-height: 340px; overflow-y: auto; margin-top: 12px; }
+.import-table { width: 100%; border-collapse: collapse; font-size: .86rem; }
+.import-table th, .import-table td { padding: 9px 11px; border-bottom: 1px solid var(--border); text-align: left; white-space: nowrap; }
+.import-table th { background: var(--bg); font-weight: 800; position: sticky; top: 0; }
+.import-table tr.row-error td { background: var(--danger-soft); color: var(--danger); }
+.import-table tr.row-dup td { background: var(--warning-soft); color: var(--warning); }
+
+/* Ví */
+.wallet-add-form { display: flex; align-items: flex-end; gap: 12px; max-width: 620px; margin-bottom: 22px; }
+.wallet-add-form .form-group { flex: 1; margin-bottom: 0; }
+.wallet-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 14px; }
+.wallet-card { display: flex; flex-direction: column; gap: 10px; padding: 18px; }
+.wallet-card.is-default { border: 2px solid var(--primary); }
+.wallet-card-heading { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.wallet-card-heading h3 { min-width: 0; overflow-wrap: anywhere; font-size: 1rem; }
+.wallet-default-label { color: var(--primary); font-size: .78rem; font-weight: 700; white-space: nowrap; }
+.wallet-balance-label { color: var(--text-soft); font-size: .82rem; }
+.wallet-balance { font-size: clamp(1.15rem, 2.5vw, 1.4rem); overflow-wrap: anywhere; }
+.wallet-card .btn { align-self: flex-start; margin-top: 4px; }

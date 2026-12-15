@@ -1,0 +1,264 @@
+/* ---------- TRANG LIÊN HỆ & CV CÁ NHÂN (chín chắn, gọn gàng, tối giản) ---------- */
+.contact-page { max-width: 920px; }
+
+.cv {
+  max-width: 880px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 276px minmax(0, 1fr);
+  gap: 0;
+  padding: 0;
+  overflow: hidden;
+  overflow-wrap: anywhere;
+}
+
+.cv-sidebar {
+  padding: 28px 24px;
+  background: var(--bg-soft);
+  border-right: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.cv-avatar-wrap {
+  display: flex;
+  justify-content: center;
+  padding-bottom: 4px;
+}
+.cv-avatar-wrap img {
+  width: 136px;
+  height: 136px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 2px solid var(--border-strong);
+  background: var(--bg);
+}
+
+.cv-body {
+  padding: 30px 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.cv-header {
+  padding-bottom: 14px;
+  border-bottom: 1.5px solid var(--border);
+}
+.cv-header h1 {
+  font-size: 1.8rem;
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -.35px;
+  color: var(--text);
+}
+.cv-title {
+  margin-top: 6px;
+  font-size: .95rem;
+  font-weight: 600;
+  color: var(--text-soft);
+  letter-spacing: .6px;
+  text-transform: uppercase;
+}
+
+.cv h2 {
+  font-size: .86rem;
+  font-weight: 700;
+  letter-spacing: .7px;
+  text-transform: uppercase;
+  color: var(--text);
+  margin: 0 0 10px;
+  padding-bottom: 6px;
+  border-bottom: 1px solid var(--border);
+}
+.cv h3 {
+  font-size: .96rem;
+  font-weight: 700;
+  line-height: 1.45;
+  color: var(--text);
+  margin: 0;
+}
+.cv p, .cv li {
+  margin: 0;
+  font-size: .92rem;
+  line-height: 1.65;
+  color: var(--text-soft);
+}
+.cv-list {
+  padding-left: 18px;
+  list-style: disc;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  margin-top: 6px;
+}
+.cv-list li { color: var(--text); }
+.cv-time { color: var(--text-soft); font-size: .85rem; margin-top: 2px; }
+
+.cv-edu-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.cv-entry {
+  padding-left: 12px;
+  border-left: 2px solid var(--border-strong);
+}
+
+/* Danh sách liên hệ ở cột trái */
+.cv-contact-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.cv-contact-bullet {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 44px;
+  padding: 8px 10px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  background: var(--card);
+  color: var(--text);
+  font-size: .86rem;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+  transition: border-color .15s ease, background .15s ease;
+}
+a.cv-contact-bullet:hover {
+  border-color: var(--border-strong);
+  background: var(--card-hover);
+}
+.cv-ci {
+  width: 28px;
+  height: 28px;
+  border-radius: 6px;
+  background: var(--primary-soft);
+  color: var(--text);
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+}
+.cv-ci svg { width: 15px; height: 15px; }
+.cv-contact-static { cursor: default; }
+
+/* Ngoại ngữ */
+.cv-lang-list {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.cv-lang-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 7px 10px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  background: var(--card);
+  color: var(--text);
+  font-size: .88rem;
+}
+.cv-lang-item strong {
+  font-size: .82rem;
+  padding: 2px 8px;
+  border-radius: 6px;
+  background: var(--primary-soft);
+  color: var(--text);
+}
+
+/* Thanh thao tác nhanh bên dưới CV */
+.cv-actions {
+  max-width: 880px;
+  margin: 16px auto 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+/* Form Góp ý & Hỗ trợ */
+.feedback {
+  max-width: 880px;
+  margin: 0 auto 16px;
+  padding: 26px 28px;
+}
+.feedback-head {
+  margin-bottom: 18px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--border);
+}
+.feedback-head h2 {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--text);
+}
+.feedback-sub {
+  margin-top: 4px;
+  font-size: .9rem;
+  color: var(--text-soft);
+}
+.feedback form {
+  display: grid;
+  gap: 14px;
+}
+.feedback-row {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+.feedback label {
+  display: grid;
+  gap: 6px;
+  font-weight: 600;
+  font-size: .88rem;
+  color: var(--text);
+}
+.feedback-submit-row {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 4px;
+}
+
+.site-footer { text-align: center; padding: 28px 0 10px; color: var(--text-soft); }
+
+@media (max-width: 768px) {
+  .cv { grid-template-columns: 1fr; }
+  .cv-sidebar { border-right: 0; border-bottom: 1px solid var(--border); padding: 22px 20px; }
+  .cv-body { padding: 22px 20px; }
+  .cv-header { text-align: center; }
+  .cv-actions { justify-content: center; }
+  .cv-actions .btn { flex: 1 1 160px; }
+}
+
+@media (max-width: 600px) {
+  .feedback { padding: 20px 16px; }
+  .feedback-row { grid-template-columns: 1fr; }
+  .feedback-submit-row .btn { width: 100%; }
+}
+
+@media print {
+  .cv {
+    grid-template-columns: 210px 1fr !important;
+    border: 0 !important;
+    box-shadow: none !important;
+  }
+  .cv-sidebar {
+    background: #fff !important;
+    border-right: 1px solid #ccc !important;
+    border-bottom: 0 !important;
+    padding: 0 18px 0 0 !important;
+  }
+  .cv-body { padding: 0 0 0 20px !important; }
+  .cv-contact-bullet, .cv-lang-item {
+    border: 0 !important;
+    padding: 3px 0 !important;
+    min-height: 0 !important;
+    background: transparent !important;
+  }
+  .cv-ci { background: transparent !important; width: 18px; height: 18px; }
+}

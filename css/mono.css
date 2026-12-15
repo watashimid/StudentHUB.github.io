@@ -1,0 +1,47 @@
+/* Tiện ích chọn vai trò & chế độ in A4 dùng chung */
+
+.role-pick {
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 10px 14px;
+  margin: 0 0 16px;
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+  background: var(--bg);
+}
+.role-pick legend {
+  font-weight: 700;
+  font-size: .88rem;
+  padding: 0 6px;
+  color: var(--text);
+}
+.role-pick label {
+  display: inline-flex;
+  gap: 8px;
+  align-items: center;
+  min-height: 44px;
+  font-weight: 600;
+  font-size: .92rem;
+  cursor: pointer;
+}
+.role-pick input[type="radio"] {
+  width: 18px;
+  height: 18px;
+  min-height: 0;
+  accent-color: var(--primary);
+}
+
+@media print {
+  @page { size: A4; margin: 10mm; }
+  :root, [data-theme] {
+    --bg: #fff; --bg-soft: #fff; --card: #fff;
+    --text: #000; --text-soft: #333; --primary: #000; --border: #ccc; --border-strong: #999;
+  }
+  body { background: #fff; color: #000; }
+  .navbar, .bottom-nav, .cv-actions, .feedback, .references-card, .site-footer,
+  .chat-fab, .chat-panel, .scroll-jump-controls, .modal-overlay, .toast-container {
+    display: none !important;
+  }
+  main.page { padding: 0 !important; margin: 0; max-width: none; }
+}

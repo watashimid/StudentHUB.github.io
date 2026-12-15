@@ -1,0 +1,335 @@
+/* ==========================================================
+   UniSpace — Responsive & Mobile-First Refinements
+   Dùng @media chuẩn để hoạt động đồng nhất trên mọi thiết bị
+   ========================================================== */
+
+/* ---------- LAPTOP (<= 1220px) ---------- */
+@media (max-width: 1220px) {
+  .schedule-layout { grid-template-columns: 214px minmax(0, 1fr) 256px; gap: 12px; }
+}
+
+@media (max-width: 1100px) {
+  .quick-actions { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .grid-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+/* ---------- TABLET VỪA (<= 960px): xếp Lịch -> Task Manager -> Mini Cal & Lọc ---------- */
+@media (max-width: 960px) {
+  .schedule-layout { grid-template-columns: 1fr; }
+  .schedule-main { order: 1; }
+  .schedule-tasks { order: 2; position: static; }
+  .schedule-tasks #taskList { max-height: 360px; }
+  .schedule-sidebar {
+    order: 3;
+    display: grid;
+    grid-template-columns: minmax(230px, 290px) minmax(0, 1fr);
+    gap: 12px;
+    align-items: start;
+  }
+  .schedule-sidebar > #createBtn { grid-column: 1 / -1; margin-bottom: 0 !important; }
+  #typeFilters {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 2px 8px;
+  }
+}
+
+/* ---------- TABLET & MOBILE (<= 860px) ---------- */
+@media (max-width: 860px) {
+  .nav-links { display: none; }
+  .hamburger { display: inline-flex; padding: 0 12px; }
+  .nav-logo .logo-text { font-size: 1.18rem; }
+  .bottom-nav { display: grid; }
+  main.page { padding-bottom: calc(146px + env(safe-area-inset-bottom)); }
+
+  .dashboard-masonry { grid-template-columns: 1fr; }
+  .grid-2, .grid-3 { grid-template-columns: 1fr; }
+  .grid-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+
+  .welcome-card { padding: 18px 20px 16px; gap: 14px; }
+  .welcome-main { grid-template-columns: 1fr; gap: 14px; }
+  .welcome-art { display: none; }
+  .welcome-text h1 { font-size: 1.5rem; }
+
+  .schedule-layout { grid-template-columns: 1fr; }
+
+  .cal-toolbar { flex-direction: column; align-items: stretch; gap: 10px; }
+  .cal-tools { justify-content: space-between; width: 100%; }
+  .cal-search { flex: 1; width: auto; }
+
+  .theme-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .page-head h1 { font-size: 1.48rem; }
+
+  /* Đẩy nút chat nổi lên trên thanh điều hướng đáy để không chồng chéo */
+  .chat-fab {
+    right: 12px;
+    bottom: calc(74px + env(safe-area-inset-bottom));
+    width: 50px;
+    height: 50px;
+  }
+  .scroll-jump-controls {
+    right: 17px;
+    bottom: calc(132px + env(safe-area-inset-bottom));
+    gap: 5px;
+  }
+  .scroll-jump-btn {
+    width: 40px;
+    height: 40px;
+  }
+  .chat-panel {
+    right: 12px;
+    bottom: calc(134px + env(safe-area-inset-bottom));
+    width: calc(100vw - 24px);
+    height: min(500px, calc(100vh - 175px));
+  }
+}
+
+/* ---------- SMARTPHONE (<= 640px) ---------- */
+@media (max-width: 640px) {
+  .container { padding: 0 12px; }
+  .navbar { height: 58px; }
+  .nav-inner { padding: 0 12px; gap: 6px; }
+  .nav-actions { gap: 4px; }
+  .icon-btn { min-width: 40px; min-height: 40px; }
+  .avatar { width: 38px; height: 38px; }
+  .hamburger .menu-label { display: none; }
+  .page { padding-top: 14px; }
+  .card { padding: 14px; border-radius: var(--radius-md); }
+  .card-header { margin-bottom: 12px; gap: 8px; }
+  .dashboard-masonry { gap: 14px; }
+
+  /* Đầu trang gọn gàng trên màn hình dọc */
+  .page-head { gap: 12px; margin-bottom: 14px; }
+  .page-head h1 { font-size: 1.38rem; }
+  .page-head .subtitle { font-size: .88rem; }
+  .page-head-actions {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+  }
+  .page-head-actions .btn {
+    width: 100%;
+    padding: 9px 10px;
+    font-size: .84rem;
+    white-space: normal;
+    text-align: center;
+  }
+  /* Khi có 3 nút ở header (VD: Smart Schedule), nút lẻ chiếm trọn hàng */
+  .page-head-actions > .btn:last-of-type:nth-of-type(odd) {
+    grid-column: 1 / -1;
+  }
+
+  /* Thống kê 2 cột gọn gàng */
+  .grid-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+  .stat-row { margin-bottom: 14px; }
+  .stat-card { padding: 13px; }
+  .stat-card .stat-icon { width: 32px; height: 32px; top: 12px; right: 12px; }
+  .stat-label { font-size: .8rem; padding-right: 36px; }
+  .stat-value { font-size: 1.08rem; }
+  .stat-sub { font-size: .76rem; }
+  .fin-stats { grid-template-columns: 1fr; gap: 8px; }
+  .balance-value { font-size: 1.5rem; }
+
+  /* Quick actions dạng lưới 2 cột rõ ràng, dễ bấm cho mọi lứa tuổi */
+  .quick-actions {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+    margin-bottom: 14px;
+  }
+  .quick-actions .qa-btn:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+    flex-direction: row;
+    min-height: 58px;
+  }
+  .qa-btn { min-height: 82px; padding: 12px 10px; gap: 8px; font-size: .86rem; }
+  .qa-icon { width: 38px; height: 38px; border-radius: 10px; }
+
+  .welcome-card { padding: 16px 14px 14px; margin-bottom: 14px; gap: 12px; }
+  .welcome-schedule { padding: 12px 13px; }
+  .welcome-chips { gap: 6px; padding-top: 12px; }
+  .welcome-text h1 { margin: 8px 0 6px; font-size: 1.32rem; }
+  .combined-productivity-grid { grid-template-columns: 96px minmax(0, 1fr); gap: 12px; }
+  .combined-productivity .productivity-ring { width: 96px; height: 96px; }
+  .combined-productivity .ring-center b { font-size: 1.2rem; }
+
+  /* Tabs cuộn ngang 1 dòng gọn gàng thay vì rớt 3 hàng */
+  .tabs {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    gap: 6px;
+    margin-bottom: 14px;
+    padding-bottom: 2px;
+  }
+  .tabs::-webkit-scrollbar { display: none; }
+  .tab-btn {
+    flex: 0 0 auto;
+    min-height: 40px;
+    padding: 8px 14px;
+    font-size: .85rem;
+    white-space: nowrap;
+  }
+
+  /* Tóm tắt giao dịch dạng lưới 2x2 dễ nhìn */
+  .tx-summary {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px 12px;
+    padding: 11px 12px;
+    font-size: .84rem;
+  }
+  .tx-summary b { font-size: .88rem; }
+
+  /* Thẻ giao dịch 2 hàng trên điện thoại: không còn chồng chữ/nút */
+  .tx-item {
+    display: grid;
+    grid-template-columns: 38px minmax(0, 1fr) auto;
+    grid-template-areas:
+      "icon info amount"
+      "actions actions actions";
+    align-items: start;
+    column-gap: 10px;
+    row-gap: 0;
+    padding: 12px 6px;
+  }
+  .tx-item .tx-icon {
+    grid-area: icon;
+    width: 38px;
+    height: 38px;
+    font-size: 1.08rem;
+    margin-top: 2px;
+  }
+  .tx-item .tx-info {
+    grid-area: info;
+    min-width: 0;
+  }
+  .tx-item .tx-name {
+    white-space: normal;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    font-size: .92rem;
+    line-height: 1.35;
+  }
+  .tx-item .tx-meta {
+    font-size: .79rem;
+    line-height: 1.4;
+    overflow-wrap: break-word;
+  }
+  .tx-item .tx-amount {
+    grid-area: amount;
+    align-self: start;
+    padding-top: 2px;
+    font-size: .9rem;
+    text-align: right;
+  }
+  .tx-item .tx-actions {
+    grid-area: actions;
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 6px;
+    margin-top: 9px;
+    padding-top: 8px;
+    border-top: 1px dashed var(--border);
+    opacity: 1;
+  }
+  .tx-item .tx-actions .mini-btn {
+    width: 100%;
+    min-width: 0;
+    min-height: 38px;
+    background: var(--bg);
+    border: 1px solid var(--border);
+  }
+
+  /* Ngân sách & Chi tiêu nhóm gọn trên điện thoại */
+  .budget-item,
+  .ge-item {
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 12px 4px;
+  }
+  .budget-overview .bo-item { min-width: 130px; padding: 12px; }
+  .cat-grid,
+  .wallet-grid { grid-template-columns: 1fr; gap: 10px; }
+
+  /* Bộ lọc */
+  .filter-bar { flex-direction: column; gap: 8px; }
+  .filter-select { width: 100%; min-width: 0; }
+  .wallet-add-form { flex-direction: column; align-items: stretch; }
+
+  /* Form & Modal tối ưu cảm ứng và tránh Safari iOS auto-zoom */
+  .input, .select, .textarea { font-size: 16px; }
+  .form-row { grid-template-columns: 1fr; gap: 10px; }
+  .modal-overlay { padding: 10px; align-items: flex-end; }
+  .modal {
+    max-height: 90dvh;
+    border-radius: var(--radius-lg) var(--radius-lg) var(--radius-md) var(--radius-md);
+  }
+  .modal-header { padding: 14px 16px 0; }
+  .modal-body { padding: 12px 16px 16px; }
+  .modal-footer { padding: 0 16px 16px; flex-wrap: wrap; }
+
+  /* Lịch: thanh công cụ gọn gàng, mini-calendar nhỏ gọn & cuộn ngang mượt */
+  .schedule-sidebar { grid-template-columns: 1fr; gap: 10px; }
+  .mini-cal-card { padding: 10px 12px; }
+  .mini-cal-head,
+  .mini-cal-grid { max-width: 268px; }
+  .mini-cal-grid .mc-day { width: 32px; height: 32px; min-height: 32px; font-size: .8rem; }
+  .cal-nav { width: 100%; justify-content: space-between; gap: 6px; }
+  .cal-title { font-size: 1.05rem; margin-left: 0; }
+  .cal-tools { flex-direction: column; align-items: stretch; gap: 8px; }
+  .cal-search { width: 100%; }
+  .view-switch {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    width: 100%;
+    overflow: hidden;
+  }
+  .view-switch button {
+    padding: 6px 4px;
+    font-size: .8rem;
+    text-align: center;
+  }
+  .time-grid, .cal-head-row, .allday-row { grid-template-columns: 48px minmax(0, 1fr); }
+  .tg-hour { font-size: .72rem; padding-right: 5px; }
+  .cal-event { font-size: .76rem; padding: 4px 6px; }
+  .agenda-item { flex-wrap: wrap; gap: 6px 10px; }
+  .agenda-item .ai-time { width: auto; font-size: .8rem; }
+  .agenda-item .ai-loc { display: none; }
+  .cal-card { max-height: calc(100vh - 230px); }
+  #eventDetailModal .modal { width: 100%; }
+
+  /* Nút thêm nhanh nổi bên trái trên mobile, đặt phía trên bottom-nav, không đụng chat-fab */
+  #addTxBtn, #createBtn {
+    position: fixed;
+    left: 12px;
+    right: auto;
+    bottom: calc(74px + env(safe-area-inset-bottom));
+    z-index: 240;
+    width: auto;
+    min-height: 46px;
+    padding: 10px 16px;
+    box-shadow: var(--shadow-lg);
+  }
+
+  /* Toast */
+  .toast-container { top: 68px; right: 12px; left: 12px; max-width: none; }
+
+  /* Group & Notes */
+  .group-card { flex-wrap: wrap; padding: 14px; }
+  .add-member-form { flex-direction: column; }
+  .notes-grid { grid-template-columns: 1fr; }
+  .note-card .note-actions { opacity: 1; }
+}
+
+/* ---------- MÀN HÌNH RẤT NHỎ (<= 400px) ---------- */
+@media (max-width: 400px) {
+  .logo-text { display: none; }
+  .grid-4 { grid-template-columns: 1fr; }
+  .theme-grid { grid-template-columns: 1fr; }
+  .footer-actions { grid-template-columns: 1fr; }
+  .welcome-chips .chip { font-size: .8rem; padding: 6px 10px; }
+}
